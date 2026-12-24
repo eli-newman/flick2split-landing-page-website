@@ -12,6 +12,7 @@ import TermsOfService from '@/pages/TermsOfService';
 import CookiePolicy from '@/pages/CookiePolicy';
 import GDPR from '@/pages/GDPR';
 import BlogPost from "./pages/BlogPost";
+import Split from "./pages/Split";
 import { HelmetProvider, Helmet } from 'react-helmet-async';
 
 const queryClient = new QueryClient();
@@ -34,6 +35,7 @@ const App = () => (
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/privacy" element={<Navigate to="/privacy-policy" replace />} />
             <Route path="/terms" element={<Navigate to="/terms-of-service" replace />} />
+            <Route path="/split/:id" element={<Split />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
