@@ -294,7 +294,7 @@ const FAQ = ({ question, answer, isVisible, delay = 0 }:
 const steps = [
   {
     title: "Download and Install",
-    description: "Download FLICK2SPLIT from the App Store or Google Play and follow the simple installation process. Create an account or sign in using your existing social accounts.",
+    description: "Download FLICK2SPLIT from the App Store and follow the simple installation process. Create an account or sign in using your existing social accounts.",
     icon: Settings
   },
   {
