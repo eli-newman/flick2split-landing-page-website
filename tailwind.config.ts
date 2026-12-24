@@ -19,6 +19,7 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: { display: ['"Bricolage Grotesque"', 'Inter', 'sans-serif'] },
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -63,6 +64,9 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
+				paper: '#FAF8F3',
+				ink: '#17152B',
+				brand: '#4A3FD4',
 				flick: {
 					blue: '#3949AB',
 					'blue-light': '#5C6BC0',
